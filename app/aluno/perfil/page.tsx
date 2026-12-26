@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Shell from "../Shell";
 import FotoPerfil from "../../FotoPerfil";
+import Lembretes from "../../Lembretes";
 import { criarClienteNavegador } from "../../lib/supabase";
 import { useAluno } from "../useAluno";
 
@@ -30,6 +31,7 @@ export default function PerfilDoAluno() {
             {uid ? <FotoPerfil uid={uid} nome={d.aluno.nome} /> : <p className="sub">Carregando...</p>}
             <p style={{ marginBottom: 0 }}><b>{d.aluno.nome}</b><br /><span className="sub">{email}</span></p>
           </section>
+          <div style={{ marginTop: 16 }}><Lembretes /></div>
         </>
       )}
     </Shell>

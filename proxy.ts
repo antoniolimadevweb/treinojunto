@@ -29,6 +29,8 @@ export async function proxy(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   const rota = request.nextUrl.pathname;
+  // Rotinas do servidor e arquivos do aplicativo têm a própria proteção ou são públicos.
+  if (rota.startsWith("/api/") || rota === "/sw.js" || rota === "/manifest.webmanifest") return response;
   const areaAluno = rota === "/aluno" || rota.startsWith("/aluno/");
   const publica = rota === "/login" || rota === "/privacidade" || rota === "/aluno/entrar";
   const ehAluno = user?.user_metadata?.papel === "aluno";

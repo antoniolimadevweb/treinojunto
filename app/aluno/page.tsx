@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Shell from "./Shell";
 import Avatar from "../Avatar";
+import Lembretes from "../Lembretes";
 import { useAluno, type DadosAluno } from "./useAluno";
 import FrequenciaSemana from "../FrequenciaSemana";
 import { dataLocal, diasDaSemana, diasEntre, nomeDoDia } from "../lib/aluno";
@@ -96,6 +97,8 @@ function Inicio({ dados, alunoId, nome }: { dados: DadosAluno; alunoId: string; 
           <p className="sub" style={{ margin: "12px 0 0" }}>Seu personal ainda não definiu uma meta semanal.</p>
         )}
       </section>
+
+      <Lembretes />
 
       <div className="tiles">
         {TILES.map((x) => (

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Sidebar from "../Sidebar";
 import FotoPerfil from "../FotoPerfil";
+import Lembretes from "../Lembretes";
 import { criarClienteNavegador } from "../lib/supabase";
 
 export default function MeuPerfil() {
@@ -33,6 +34,7 @@ export default function MeuPerfil() {
             <p className="sub">Carregando...</p>
           )}
         </section>
+        <div style={{ marginTop: 16 }}><Lembretes /></div>
       </main>
     </div>
   );

@@ -10,6 +10,8 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "TreinoJunto",
   description: "Treino, evolução e resultados, juntos.",
+  icons: { apple: "/icons/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: "TreinoJunto" },
 };
 
 // Aplica o tema salvo antes da página aparecer, para não piscar. O padrão é o escuro.
