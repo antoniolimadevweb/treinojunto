@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import Sidebar from "../Sidebar";
 import Avatar from "../Avatar";
+import AvisoAssinatura from "../AvisoAssinatura";
 import { criarClienteNavegador } from "../lib/supabase";
 import { STATUS, iniciais, paraNumero, type Aluno, type StatusAluno } from "../lib/alunos";
 
@@ -81,6 +82,7 @@ export default function Alunos() {
     <div className="app">
       <Sidebar />
       <main>
+        <AvisoAssinatura />
         <div className="top">
           <div>
             <h1>Alunos</h1>

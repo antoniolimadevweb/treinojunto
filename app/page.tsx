@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Sidebar from "./Sidebar";
 import Avatar from "./Avatar";
+import AvisoAssinatura from "./AvisoAssinatura";
 import FrequenciaSemana from "./FrequenciaSemana";
 import { dataLocal, diasDaSemana, diasEntre } from "./lib/aluno";
 import { criarClienteNavegador } from "./lib/supabase";
@@ -94,6 +95,7 @@ export default function Home() {
     <div className="app">
       <Sidebar />
       <main>
+        <AvisoAssinatura />
         <div className="top">
           <div>
             <h1>Olá, {nome.split(" ")[0] || "Personal"}!</h1>

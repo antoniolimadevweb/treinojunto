@@ -65,7 +65,7 @@ export default function Sidebar() {
         <TemaToggle className="tema-side" />
         <div className="me">
           <Link href="/perfil" aria-label="Meu perfil"><Avatar uid={uid} nome={nomeExibido} /></Link>
-          <div><b><Link href="/perfil">{nomeExibido}</Link></b><button type="button" className="sair" onClick={sair}>Sair</button></div>
+          <div><b><Link href="/perfil">{nomeExibido}</Link></b><button type="button" className="sair" onClick={sair}>Sair</button><Link href="/assinatura" className="sair" style={{ display: "block" }}>Assinatura</Link></div>
         </div>
       </aside>
     </>
